@@ -1,5 +1,5 @@
-import {Avatar, Chip, Link, Typography} from "@mui/material";
-import {memo} from "react";
+import { Avatar, Chip, Link, Typography } from "@mui/material";
+import { memo } from "react";
 
 export const Prompt = memo(({ noun }) => {
   return (
@@ -20,4 +20,4 @@ export const Prompt = memo(({ noun }) => {
   );
 });
 
-const flag = <Avatar>🇺🇸</Avatar>;
+const flag = <Avatar>🏴󠁧󠁢󠁥󠁮󠁧󠁿</Avatar>;
