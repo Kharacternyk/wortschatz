@@ -12,12 +12,13 @@ export const Prompt = memo(({ noun }) => {
           rel="noopener"
           tabIndex={-1}
         >
-          <Chip avatar={flag} label={noun}></Chip>
+          <Chip avatar={donut} label={noun} />
         </Link>
       </span>{" "}
-      auf Deutsch?
+      auf <Chip avatar={pretzel} label={Deutsch} />?
     </Typography>
   );
 });
 
-const flag = <Avatar>🏴󠁧󠁢󠁥󠁮󠁧󠁿</Avatar>;
+const donut = <Avatar>🍩</Avatar>;
+const pretzel = <Avatar>🥨</Avatar>;
