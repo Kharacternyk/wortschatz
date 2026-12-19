@@ -15,7 +15,7 @@ export const Prompt = memo(({ noun }) => {
           <Chip avatar={donut} label={noun} />
         </Link>
       </span>{" "}
-      auf <Chip avatar={pretzel} label={Deutsch} />?
+      auf <Chip avatar={pretzel} label={"Deutsch"} />?
     </Typography>
   );
 });
